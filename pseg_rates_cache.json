@@ -1,0 +1,1065 @@
+{
+  "scraped_at": "2026-12-16T14:28:30",
+  "schedule": {
+    "2025-05": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.122603,
+      "flag": "stale"
+    },
+    "2025-06": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.130053,
+      "flag": "estimate"
+    },
+    "2025-07": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.118428,
+      "flag": "estimate"
+    },
+    "2025-08": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.127798,
+      "flag": "estimate"
+    },
+    "2025-09": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.130177,
+      "flag": "estimate"
+    },
+    "2025-10": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.129685,
+      "flag": "confirmed"
+    },
+    "2025-11": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.127804,
+      "flag": "confirmed"
+    },
+    "2025-12": {
+      "basic_day": 0.54,
+      "der_rate": 0.005554,
+      "mfc_rate": 0.001886,
+      "cbc_rate": 0.033,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "t2_S": 0.1348,
+          "t2_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.0561,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1021,
+          "exc_S": 0.1348,
+          "exc_W": 0.1021,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.125526,
+      "flag": "confirmed"
+    },
+    "2026-01": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.129777,
+      "flag": "confirmed"
+    },
+    "2026-02": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.146948,
+      "flag": "confirmed"
+    },
+    "2026-03": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.165666,
+      "flag": "confirmed"
+    },
+    "2026-04": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.165927,
+      "flag": "confirmed"
+    },
+    "2026-05": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.160182,
+      "flag": "confirmed"
+    },
+    "2026-06": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.151767,
+      "flag": "scraped"
+    },
+    "2026-07": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.133729,
+      "flag": "scraped"
+    },
+    "2026-08": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.116387,
+      "flag": "scraped"
+    },
+    "2026-09": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.139822,
+      "flag": "scraped"
+    },
+    "2026-10": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.1392,
+      "flag": "scraped"
+    },
+    "2026-11": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.142906,
+      "flag": "scraped"
+    },
+    "2026-12": {
+      "basic_day": 0.56,
+      "der_rate": 0.006014,
+      "mfc_rate": 0.001763,
+      "cbc_rate": 0.0372,
+      "dsa_rate": -0.0006,
+      "rda_rate": -0.0003,
+      "nysa_pct": 0.0027,
+      "pilots_pct": 0.0215,
+      "suffolk_pct": 0.0231,
+      "salestax_pct": 0.025,
+      "delivery": {
+        "580": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "t2_S": 0.1348,
+          "t2_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.0585,
+          "psc_mult": 1.0
+        },
+        "180": {
+          "t1_S": 0.1064,
+          "t1_W": 0.1064,
+          "exc_S": 0.1348,
+          "exc_W": 0.1064,
+          "psc_mult": 1.0
+        },
+        "194": {
+          "off_S": 0.1093,
+          "off_W": 0.0929,
+          "peak_S": 0.2217,
+          "peak_W": 0.1885,
+          "mult_off": 0.83,
+          "mult_peak_S": 1.9505,
+          "mult_peak_W": 2.134
+        },
+        "195": {
+          "so_S": 0.0452,
+          "so_W": 0.045,
+          "off_S": 0.1388,
+          "off_W": 0.0929,
+          "peak_S": 0.2979,
+          "peak_W": 0.244,
+          "mult_so": 0.6,
+          "mult_off": 1.0,
+          "mult_peak_S": 1.7419,
+          "mult_peak_W": 1.9688
+        }
+      },
+      "psc": 0.124814,
+      "flag": "scraped"
+    }
+  }
+}
